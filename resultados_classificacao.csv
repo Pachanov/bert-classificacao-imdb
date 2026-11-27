@@ -1,0 +1,4 @@
+experimento,modo,lr,parametros_totais,parametros_treinaveis,tempo_total_s,acc_treino_ultima_epoca,acc_teste
+congelado_lr_padrao,congelado,2e-05,109483778,1538,17,0.5216,0.557
+completo,completo,2e-05,109483778,109483778,61,0.8988,0.8625
+congelado_lr_alto,congelado,0.001,109483778,1538,19,0.653,0.6555
